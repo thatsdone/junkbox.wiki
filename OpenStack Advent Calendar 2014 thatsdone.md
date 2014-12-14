@@ -79,7 +79,7 @@ DVRの詳細については、Juniper 中嶋さんや、私の同僚のマ・カ
   * 上述の環境を用意するため、私は手元の Windows PC で devstack 用のVMを３つ、さらに極小サイズの vyos を1つ用意 L3 SW の代わりにしています。図のような感じです。
     - Controller  x 1 node
     - Compute     x 2 nodes (スペースの都合で図には Compute が1台しかありませんが、実際は2台です)
-    - L3SW(vyos0) x 1 node
+    - L3SW(vyos)  x 1 node
 
 ![figure1](https://github.com/thatsdone/junkbox/blob/master/images/openstack-adc-2014.png)
 
