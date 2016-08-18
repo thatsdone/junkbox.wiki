@@ -1,10 +1,9 @@
-Public Works
-============
+# Public Works
 
 Mostly record for myself.
 
-Current
---------
+## Current
+### BugFixes
 * https://bugs.launchpad.net/devstack/+bug/1614185
 * https://bugs.launchpad.net/devstack/+bug/1613071
 * https://bugs.launchpad.net/nova/+bug/1461827
