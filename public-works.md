@@ -4,9 +4,11 @@ Mostly record for myself.
 
 ## Current
 ### BugFixes
-* https://bugs.launchpad.net/devstack/+bug/1614185
-* https://bugs.launchpad.net/devstack/+bug/1613071
-* https://bugs.launchpad.net/nova/+bug/1461827
+* https://bugs.launchpad.net/devstack/+bug/1614185 (devstack)
+  * https://review.openstack.org/#/c/355253/
+* https://bugs.launchpad.net/devstack/+bug/161307 (devstack)
+  * https://review.openstack.org/#/c/357325/
+* https://bugs.launchpad.net/nova/+bug/1461827 (nova)
 
 Old Days
 --------
