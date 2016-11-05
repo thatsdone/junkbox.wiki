@@ -2,6 +2,8 @@
 
 Mostly record for myself.
 
+[[notes]]
+
 ## Current
 ### BugFixes
 * https://bugs.launchpad.net/devstack/+bug/1614185 (devstack)
