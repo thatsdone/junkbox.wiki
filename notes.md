@@ -2,7 +2,7 @@
 * Neutron LBaaS act/sby (from T)
 * Read-only admin (from Y)
 * qcow2 support for ceph epheral boot (from S)
-* Horizon Neutron LBaaS API v2 support (from Thai etc.)
+* ~~Horizon Neutron LBaaS API v2 support (from Kw etc.)~~
 * Octavia CLI (from Kw)
 * Cinder on Cinder (from C)
 * vMotion like instance/storage simultaneous migration (from K)
