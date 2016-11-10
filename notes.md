@@ -1,10 +1,11 @@
 ## New Features
+* virtio-scsi support (from T)
 * Neutron LBaaS act/sby (from T)
 * Read-only admin (from Y)
 * qcow2 support for ceph epheral boot (from S)
 * ~~Horizon Neutron LBaaS API v2 support (from Kw etc.)~~
 * Octavia CLI (from Kw)
-* Cinder on Cinder (from C)
+* Cinder on Cinder (from Cm)
 * vMotion like instance/storage simultaneous migration (from K)
 * Neutron L3-HA failback (from K/Kw)
   * http://www.virtualtothecore.com/en/manual-failover-of-keepalived/
