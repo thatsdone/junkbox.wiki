@@ -6,6 +6,8 @@ Mostly record for myself.
 
 ## Current
 ### BugFixes
+* https://bugs.launchpad.net/nova/+bug/1719364 (nova)
+  * https://review.openstack.org/507205
 * https://bugs.launchpad.net/devstack/+bug/1614185 (devstack)
   * https://review.openstack.org/#/c/355253/
 * https://bugs.launchpad.net/devstack/+bug/161307 (devstack)
