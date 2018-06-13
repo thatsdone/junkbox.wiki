@@ -15,7 +15,7 @@
 * 小肥羊 赤坂店 
   * 2018/06/13
   * https://tabelog.com/tokyo/A1308/A130801/13041906/
-  * まあ普通の中華かな。店はとてもひろい。
+  * まあ普通の中華かな。店はとてもひろく、食堂ではなくレストラン。
 * veggie tempo
   * 2018/06/11
   * http://picbear.online/veggietempo
