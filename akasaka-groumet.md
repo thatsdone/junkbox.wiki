@@ -16,7 +16,7 @@
   * https://tabelog.com/tokyo/A1308/A130801/13061773/
   * 普通におなかいっぱいになる中華。ランチのお値段も赤坂としてはかなりリーズナブル。
 * (番外) Restrante-Bar GALICIA
-  * 2016/06/20
+  * 2018/06/20
   * http://cordon-bleu.co.jp/galicia/
   * ここは赤坂でなく有明。
 * シェ・ミカワ 
