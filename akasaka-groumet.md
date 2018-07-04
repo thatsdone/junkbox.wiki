@@ -7,10 +7,13 @@
 * 瓢六亭
   * https://tabelog.com/tokyo/A1308/A130801/13202274/
   * ランチで行ってみたい。
-* 白碗竹筷樓　赤坂
-  * https://tabelog.com/tokyo/A1308/A130801/13002817/
+
 
 ## 実績
+* 白碗竹筷樓　赤坂
+  * 2018/07/04
+  * https://tabelog.com/tokyo/A1308/A130801/13002817/
+  * ちょっと高めだが激うま！！
 * TABERNA YUKI (タベルナ ユキ)
   * 2018/07/03
   * https://tabelog.com/tokyo/A1308/A130801/13147471/
