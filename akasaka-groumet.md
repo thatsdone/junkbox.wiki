@@ -8,8 +8,10 @@
   * https://tabelog.com/tokyo/A1308/A130801/13202274/
   * ランチで行ってみたい。
 
-
 ## 実績
+* 龍之紅河
+  * 2018/07/10
+  * https://tabelog.com/tokyo/A1308/A130801/13047560/
 * Vila Moura 赤坂サカス店
   * 2018/07/09
   * https://tabelog.com/tokyo/A1308/A130801/13097683/
