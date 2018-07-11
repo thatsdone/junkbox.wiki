@@ -9,6 +9,10 @@
   * ランチで行ってみたい。
 * ふじとはち 赤坂店
   * https://tabelog.com/tokyo/A1308/A130801/13135253/
+* 山本のハンバーグ 赤坂見附
+  * https://tabelog.com/tokyo/A1308/A130801/13114423/
+* 赤坂 うまや
+  * https://tabelog.com/tokyo/A1308/A130801/13005690/
 
 ## 実績
 * 龍之紅河
