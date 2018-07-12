@@ -15,6 +15,10 @@
   * https://tabelog.com/tokyo/A1308/A130801/13005690/
 
 ## 実績
+* Costa Latina 赤坂店
+  * 2018/07/12
+  * https://tabelog.com/tokyo/A1308/A130801/13210358/
+  * にくぅ！
 * かおたんラーメン 赤坂店
   * 2018/07/11
   * https://tabelog.com/tokyo/A1308/A130801/13005024/
