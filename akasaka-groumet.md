@@ -7,14 +7,17 @@
 * 瓢六亭
   * https://tabelog.com/tokyo/A1308/A130801/13202274/
   * ランチで行ってみたい。
-* ふじとはち 赤坂店
-  * https://tabelog.com/tokyo/A1308/A130801/13135253/
+
 * 山本のハンバーグ 赤坂見附
   * https://tabelog.com/tokyo/A1308/A130801/13114423/
 * 赤坂 うまや
   * https://tabelog.com/tokyo/A1308/A130801/13005690/
 
 ## 実績
+* ふじとはち 赤坂店
+  * 2018/07/17
+  * https://tabelog.com/tokyo/A1308/A130801/13135253/
+  * 静岡郷土の味。焼津定食\750-でおなかいっぱい。しあわせ :)
 * Costa Latina 赤坂店
   * 2018/07/12
   * https://tabelog.com/tokyo/A1308/A130801/13210358/
