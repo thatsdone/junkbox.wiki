@@ -14,6 +14,10 @@
   * https://tabelog.com/tokyo/A1308/A130801/13005690/
 
 ## 実績
+* 鶏すき焼き はら志の
+  * 2017/07/30
+  * https://tabelog.com/tokyo/A1308/A130801/13200171/
+  * おいしい :)
 * 大分 もん
   * 2018/07/26
   * https://tabelog.com/tokyo/A1308/A130801/13194728/
