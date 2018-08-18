@@ -7,14 +7,14 @@
 * 瓢六亭
   * https://tabelog.com/tokyo/A1308/A130801/13202274/
   * ランチで行ってみたい。
-
 * 赤坂 うまや
   * https://tabelog.com/tokyo/A1308/A130801/13005690/
-
-* そのほか
+* 六波羅
+  * https://tabelog.com/tokyo/A1308/A130801/13007878/
+* カントリーハウス
   * https://tabelog.com/tokyo/A1308/A130801/13024997/
-  * 山本のハンバーグ 赤坂見附
-    * https://tabelog.com/tokyo/A1308/A130801/13114423/
+* 山本のハンバーグ 赤坂見附
+  * https://tabelog.com/tokyo/A1308/A130801/13114423/
 
 
 ## 実績
