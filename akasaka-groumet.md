@@ -14,6 +14,10 @@
   * https://tabelog.com/tokyo/A1308/A130801/13114423/
 
 ## 実績
+* MAGNET
+  * 2018/08/22
+  * https://tabelog.com/tokyo/A1307/A130701/13186198/
+  * ここは六本木の交差点の近く。大食い女子も満足できるはず :)
 * 酒菜 すずき
   * 2018/08/21
   * https://tabelog.com/tokyo/A1308/A130801/13135966/
