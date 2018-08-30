@@ -6,14 +6,17 @@
 
 * 赤坂 うまや
   * https://tabelog.com/tokyo/A1308/A130801/13005690/
-* 六波羅
-  * https://tabelog.com/tokyo/A1308/A130801/13007878/
+
 * カントリーハウス
   * https://tabelog.com/tokyo/A1308/A130801/13024997/
 * 山本のハンバーグ 赤坂見附
   * https://tabelog.com/tokyo/A1308/A130801/13114423/
 
 ## 実績
+* 六波羅
+  * 2018/08/30
+  * https://tabelog.com/tokyo/A1308/A130801/13007878/
+  * 串揚げのお店。ランチは串揚げランチ(1000JPY)一択。(ﾟдﾟ)ｳﾏｰ
 * Bistro K
   * 2018/08/29
   * https://tabelog.com/tokyo/A1308/A130801/13146046/
