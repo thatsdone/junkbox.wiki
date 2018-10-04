@@ -13,6 +13,18 @@
   * https://tabelog.com/tokyo/A1308/A130801/13114423/
 
 ## 実績
+* Barny
+  * 2018/10/04
+  * https://tabelog.com/tokyo/A1308/A130801/13218865/
+  * ごく最近('18/10時点)ランチを始めたとのこと。ビーフシチューうまい。下の方にでてくる「肉じるや3」の地下。
+* New Zealand Cafe Akasaka
+  * 2018/10/03
+  * https://tabelog.com/tokyo/A1308/A130801/13208421/
+  * お茶するにはいいのだが、ランチはうーんどうかな...
+* Rak Thai
+  * 2018/09/25
+  * https://tabelog.com/tokyo/A1305/A130501/13205403/
+  * ここは池袋(番外編)。わりと本格的な辛さ。
 * アオザイ
   * 2018/09/13
   * https://tabelog.com/tokyo/A1308/A130801/13002765/
