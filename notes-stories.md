@@ -1,5 +1,6 @@
 # stories
 * working
+  * [誰にでもできる影から助ける魔王討伐](https://kakuyomu.jp/works/1177354054880238351)
   * [異邦人、ダンジョンに潜る。](https://kakuyomu.jp/works/1177354054883170654)
   * [魔女と狼に育てられた子供](https://kakuyomu.jp/works/1177354054884297356)
   * [複雑系彼女のゲーム](https://ncode.syosetu.com/n6914eh/)
