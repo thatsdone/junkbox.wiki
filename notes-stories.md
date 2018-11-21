@@ -21,8 +21,7 @@
   * [魔王の称号](https://kakuyomu.jp/works/1177354054881037571)
   * [遺伝子分布論 102K](https://kakuyomu.jp/works/1177354054887118069)
   * [科学の終点は、魔法の世界](https://ncode.syosetu.com/n1791eu/)
-  * 
-[俺の家に魔法少女が花嫁修業に来てからの(非)日常](https://kakuyomu.jp/works/1177354054884488362)
+  * [俺の家に魔法少女が花嫁修業に来てからの(非)日常](https://kakuyomu.jp/works/1177354054884488362)
 * suspended
   * [紅霞後宮物語　第零幕／雪村花菜](https://kakuyomu.jp/works/4852201425155018614)
   * [紅霞後宮物語　中幕／雪村花菜](https://kakuyomu.jp/works/1177354054883897992)
