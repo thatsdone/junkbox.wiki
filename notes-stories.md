@@ -34,4 +34,4 @@
   * [魔法大学院第三呪術研究室には研究費がない](https://kakuyomu.jp/works/4852201425154885756)
   * [シャバの「普通」は難しい](https://ncode.syosetu.com/n0641eh/)
   * [きみは小さな居候](https://ncode.syosetu.com/n6016bv/)
-
+  * [幼女戦記web版](http://www.mai-net.net/bbs/sst/sst.php?act=dump&cate=tiraura&all=24734)
