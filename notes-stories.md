@@ -9,7 +9,6 @@
   * [剣神と魔帝の息子はダテじゃない](https://kakuyomu.jp/works/1177354054884243039)
   * [隠れ勇者と押しかけエルフ](https://kakuyomu.jp/works/1177354054882076467)
   * [世間知らずの錬金術師　―全てを極めたので、次は未来を観光することにした―](https://ncode.syosetu.com/n7546fa/)
-  * [幽（かけそ）しな存在に眠る夢](https://kakuyomu.jp/works/1177354054887021208)
   * [異世界から聖女が来るようなので、邪魔者は消えようと思います](https://kakuyomu.jp/works/1177354054886293774)
 * [七野りく](https://kakuyomu.jp/users/yukinagi)
   * [公女殿下の家庭教師](https://kakuyomu.jp/works/1177354054884195461)
@@ -23,6 +22,7 @@
   * [複雑系彼女のゲーム](https://ncode.syosetu.com/n6914eh/)
   * [10044年の時間跳躍（タイムリープ）](https://kakuyomu.jp/works/1177354054887212969)
   * [遺伝子分布論 102K](https://kakuyomu.jp/works/1177354054887118069)
+  * [幽（かけそ）しな存在に眠る夢](https://kakuyomu.jp/works/1177354054887021208)
 * misc.
   * [始まりの魔法使い](https://kakuyomu.jp/works/4852201425154953954)
   * [科学の終点は、魔法の世界](https://ncode.syosetu.com/n1791eu/)
