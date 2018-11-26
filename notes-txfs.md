@@ -34,6 +34,10 @@ txfs/linux-3.18.22-mod/fs/sync.c
 
 txfs/linux-3.18.22-mod/fs/user_tx.c
 txfs/linux-3.18.22-mod/fs/file_memlog.c
+txfs/linux-3.18.22-mod/fs/namei_memlog.c
+txfs/linux-3.18.22-mod/fs/inode_memlog.c
+txfs/linux-3.18.22-mod/fs/dcache_memlog.c
+txfs/linux-3.18.22-mod/fs/dcache_memlog.h
 
 txfs/linux-3.18.22-mod/fs/memlog/dcache.c
 txfs/linux-3.18.22-mod/fs/memlog/Kconfig
@@ -42,10 +46,6 @@ txfs/linux-3.18.22-mod/fs/memlog/log.h
 txfs/linux-3.18.22-mod/fs/memlog/Makefile
 txfs/linux-3.18.22-mod/fs/memlog/page.c
 txfs/linux-3.18.22-mod/fs/memlog/page_conflict.c
-txfs/linux-3.18.22-mod/fs/namei_memlog.c
-txfs/linux-3.18.22-mod/fs/dcache_memlog.c
-txfs/linux-3.18.22-mod/fs/dcache_memlog.h
-txfs/linux-3.18.22-mod/fs/inode_memlog.c
 
 
 txfs/linux-3.18.22-mod/fs/jbd2/commit.c
