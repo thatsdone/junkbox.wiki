@@ -20,9 +20,11 @@
    * https://www.usenix.org/system/files/conference/fast16/fast16-papers-shin.pdf
 10. https://www.usenix.org/conference/fast-09/enabling-transactional-file-access-lightweight-kernel-extensions
     * https://www.usenix.org/event/fast09/tech/full_papers/spillane/spillane.pdf
-11. https://www.usenix.org/conference/fast15/technical-sessions/presentation/verma
+11. Failure-Atomic Updates of Application Data in a Linux File System
     * https://www.usenix.org/conference/fast15/technical-sessions/presentation/verma
-12. http://dl.acm.org/citation.cfm?id=1242521
+    * https://www.usenix.org/system/files/conference/fast15/fast15-paper-verma.pdf
+12. Extending ACID semantics to the file system
+    * http://dl.acm.org/citation.cfm?id=1242521
     * https://www.usenix.org/event/fast05/wips/wright.pdf
 
 
