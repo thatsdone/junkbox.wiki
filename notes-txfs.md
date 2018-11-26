@@ -97,7 +97,8 @@ Only in txfs/linux-3.18.22-mod/include/linux: memlog.h
    * https://cseweb.ucsd.edu/~swanson/papers/SOSP2013-MARS.pdf
 3. OdeFS: A File System Interface to an Object-Oriented Database 
    * http://www.vldb.org/conf/1994/P249.PDF
-4. https://www.usenix.org/conference/atc18/presentation/hu
+4. TxFS: Leveraging File-System Crash Consistency to Provide ACID Transactions
+   * https://www.usenix.org/conference/atc18/presentation/hu
 5. https://www.usenix.org/conference/atc15/technical-session/presentation/min
    * https://www.usenix.org/system/files/conference/atc15/atc15-paper-min.pdf
 6. All File Systems Are Not Created Equal: On the Complexity of Crafting Crash-Consistent Applications
