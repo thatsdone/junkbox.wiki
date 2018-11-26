@@ -7,7 +7,8 @@
    * http://research.cs.wisc.edu/adsl/Publications/optfs-sosp13.pdf
 2. https://dl.acm.org/citation.cfm?id=2522724
    * https://cseweb.ucsd.edu/~swanson/papers/SOSP2013-MARS.pdf
-3. http://www.vldb.org/conf/1994/P249.PDF
+3. OdeFS: A File System Interface to an Object-Oriented Database 
+   * http://www.vldb.org/conf/1994/P249.PDF
 4. https://www.usenix.org/conference/atc18/presentation/hu
 5. https://www.usenix.org/conference/atc15/technical-session/presentation/min
    * https://www.usenix.org/system/files/conference/atc15/atc15-paper-min.pdf
