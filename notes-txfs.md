@@ -18,12 +18,11 @@
 8. Windows Internals
 9. https://www.usenix.org/node/194397
    * https://www.usenix.org/system/files/conference/fast16/fast16-papers-shin.pdf
-10.  https://www.usenix.org/conference/fast-09/enabling-transactional-file-access-lightweight-kernel-extensions
+10. https://www.usenix.org/conference/fast-09/enabling-transactional-file-access-lightweight-kernel-extensions
     * https://www.usenix.org/event/fast09/tech/full_papers/spillane/spillane.pdf
 11. https://www.usenix.org/conference/fast15/technical-sessions/presentation/verma
     * https://www.usenix.org/conference/fast15/technical-sessions/presentation/verma
-12. http://yagami12.hatenablog.com/entry/2017/12/30/175113
-    * http://dl.acm.org/citation.cfm?id=1242521
+12. http://dl.acm.org/citation.cfm?id=1242521
     * https://www.usenix.org/event/fast05/wips/wright.pdf
 
 
