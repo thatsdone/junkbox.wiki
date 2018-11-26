@@ -12,7 +12,8 @@
 4. https://www.usenix.org/conference/atc18/presentation/hu
 5. https://www.usenix.org/conference/atc15/technical-session/presentation/min
    * https://www.usenix.org/system/files/conference/atc15/atc15-paper-min.pdf
-6. https://www.usenix.org/node/186195
+6. All File Systems Are Not Created Equal: On the Complexity of Crafting Crash-Consistent Applications
+   * https://www.usenix.org/node/186195
    * https://www.usenix.org/system/files/conference/osdi14/osdi14-paper-pillai.pdf
 7. https://dl.acm.org/citation.cfm?id=1855752
    *  https://www.usenix.org/event/osdi08/tech/full_papers/prabhakaran/prabhakaran.pdf
