@@ -70,6 +70,22 @@ $ egrep ^diff   txfs-arch-x86.diff  | awk '{print $4;}'
 txfs/linux-3.18.22-mod/arch/x86/configs/x86_64_defconfig
 txfs/linux-3.18.22-mod/arch/x86/syscalls/syscall_64.tbl
 
+新規分を検出...
+
+Only in txfs/linux-3.18.22-mod/fs: dcache_memlog.c
+Only in txfs/linux-3.18.22-mod/fs: dcache_memlog.h
+Only in txfs/linux-3.18.22-mod/fs/ext4: ext4_memlog.c
+Only in txfs/linux-3.18.22-mod/fs/ext4: ext4_memlog.h
+Only in txfs/linux-3.18.22-mod/fs/ext4: super_memlog.c
+Only in txfs/linux-3.18.22-mod/fs: file_memlog.c
+Only in txfs/linux-3.18.22-mod/fs: inode_memlog.c
+Only in txfs/linux-3.18.22-mod/fs: memlog
+Only in txfs/linux-3.18.22-mod/fs: namei_memlog.c
+Only in txfs/linux-3.18.22-mod/fs: user_tx.c
+Only in txfs/linux-3.18.22-mod/include/linux: memlog_constants.h
+Only in txfs/linux-3.18.22-mod/include/linux: memlog.h
+
+
 
 ```
 
