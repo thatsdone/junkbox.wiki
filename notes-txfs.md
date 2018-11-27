@@ -1,6 +1,11 @@
 # txfs関連メモ
 
 
+# Notes
+## Filesystem Consistency
+* Crash Consistency - Rethinking the Fundamental Abstractions of the File System
+   * https://queue.acm.org/detail.cfm?id=2801719
+
 # Implementation
 
 おもったよりも ext4/jbd2以外をいじってあるようだ。元の diff 自体は -Nru でとってある。
