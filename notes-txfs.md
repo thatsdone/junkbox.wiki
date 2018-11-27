@@ -7,6 +7,11 @@
 
 ```
 $ egrep ^diff   txfs-fs.diff  | awk '{print $4;}'
+txfs/linux-3.18.22-mod/fs/Kconfig
+txfs/linux-3.18.22-mod/fs/Makefile
+
+txfs/linux-3.18.22-mod/fs/libfs.c
+
 txfs/linux-3.18.22-mod/fs/attr.c
 txfs/linux-3.18.22-mod/fs/bad_inode.c
 txfs/linux-3.18.22-mod/fs/block_dev.c
@@ -18,9 +23,6 @@ txfs/linux-3.18.22-mod/fs/file.c
 txfs/linux-3.18.22-mod/fs/fs-writeback.c
 txfs/linux-3.18.22-mod/fs/inode.c
 txfs/linux-3.18.22-mod/fs/internal.h
-txfs/linux-3.18.22-mod/fs/Kconfig
-txfs/linux-3.18.22-mod/fs/libfs.c
-txfs/linux-3.18.22-mod/fs/Makefile
 txfs/linux-3.18.22-mod/fs/namei.c
 txfs/linux-3.18.22-mod/fs/namespace.c
 txfs/linux-3.18.22-mod/fs/notify/fsnotify.c
