@@ -1,5 +1,6 @@
 # stories
 * fantasy
+  * [ドラヴァニア戦記](https://kakuyomu.jp/works/1177354054884462712)
   * [誰にでもできる影から助ける魔王討伐](https://kakuyomu.jp/works/1177354054880238351)
   * [異邦人、ダンジョンに潜る。](https://kakuyomu.jp/works/1177354054883170654)
   * [魔女と狼に育てられた子供](https://kakuyomu.jp/works/1177354054884297356)
@@ -16,8 +17,8 @@
   * [とある小悪党の恋](https://kakuyomu.jp/works/1177354054886099336)
   * [剣星様は甘やかしたい！](https://kakuyomu.jp/works/1177354054885753864)
 * SF
+  * [放浪者達の狂騒曲](https://kakuyomu.jp/works/1177354054886331107)
   * [レッドサン ブラックムーン](https://kakuyomu.jp/works/1177354054887217272)
-  * [契赫のフォルクール －英国幻想蒸気譚－](https://kakuyomu.jp/works/4852201425154884427)
   * [Hi-G. A long long long Distance](https://kakuyomu.jp/works/1177354054880231475)
   * [複雑系彼女のゲーム](https://ncode.syosetu.com/n6914eh/)
   * [10044年の時間跳躍（タイムリープ）](https://kakuyomu.jp/works/1177354054887212969)
@@ -27,6 +28,7 @@
   * [始まりの魔法使い](https://kakuyomu.jp/works/4852201425154953954)
   * [科学の終点は、魔法の世界](https://ncode.syosetu.com/n1791eu/)
 * suspended
+  * [契赫のフォルクール －英国幻想蒸気譚－](https://kakuyomu.jp/works/4852201425154884427)
   * [紅霞後宮物語　第零幕／雪村花菜](https://kakuyomu.jp/works/4852201425155018614)
   * [紅霞後宮物語　中幕／雪村花菜](https://kakuyomu.jp/works/1177354054883897992)
   * [なら僕は君の事など好きにならないと、何度でも誓おう](https://ncode.syosetu.com/n6167ef/)
