@@ -9,8 +9,6 @@
   * [リアリスト魔王による聖域なき異世界改革](https://ncode.syosetu.com/n2360eu/)
   * [剣神と魔帝の息子はダテじゃない](https://kakuyomu.jp/works/1177354054884243039)
   * [隠れ勇者と押しかけエルフ](https://kakuyomu.jp/works/1177354054882076467)
-  * [世間知らずの錬金術師　―全てを極めたので、次は未来を観光することにした―](https://ncode.syosetu.com/n7546fa/)
-  * [異世界から聖女が来るようなので、邪魔者は消えようと思います](https://kakuyomu.jp/works/1177354054886293774)
 * [七野りく](https://kakuyomu.jp/users/yukinagi)
   * [公女殿下の家庭教師](https://kakuyomu.jp/works/1177354054884195461)
   * [辺境都市の育成者](https://kakuyomu.jp/works/1177354054884214319)
@@ -19,6 +17,7 @@
 * SF
   * [放浪者達の狂騒曲](https://kakuyomu.jp/works/1177354054886331107)
   * [レッドサン ブラックムーン](https://kakuyomu.jp/works/1177354054887217272)
+  * [鉄錆びの女王機兵](https://kakuyomu.jp/works/1177354054885808737)
   * [Hi-G. A long long long Distance](https://kakuyomu.jp/works/1177354054880231475)
   * [複雑系彼女のゲーム](https://ncode.syosetu.com/n6914eh/)
   * [10044年の時間跳躍（タイムリープ）](https://kakuyomu.jp/works/1177354054887212969)
@@ -35,6 +34,8 @@
   * [俺の家に魔法少女が花嫁修業に来てからの(非)日常](https://kakuyomu.jp/works/1177354054884488362)
   * [魔王の称号](https://kakuyomu.jp/works/1177354054881037571)
   * [剣と魔法とサイエンス](https://kakuyomu.jp/works/1177354054887316939)
+  * [異世界から聖女が来るようなので、邪魔者は消えようと思います](https://kakuyomu.jp/works/1177354054886293774)
+  * [世間知らずの錬金術師　―全てを極めたので、次は未来を観光することにした―](https://ncode.syosetu.com/n7546fa/)
 * completed
   * [魔法大学院第三呪術研究室には研究費がない](https://kakuyomu.jp/works/4852201425154885756)
   * [シャバの「普通」は難しい](https://ncode.syosetu.com/n0641eh/)
