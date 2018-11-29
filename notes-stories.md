@@ -27,7 +27,6 @@
   * [始まりの魔法使い](https://kakuyomu.jp/works/4852201425154953954)
   * [科学の終点は、魔法の世界](https://ncode.syosetu.com/n1791eu/)
 * suspended
-  * [契赫のフォルクール －英国幻想蒸気譚－](https://kakuyomu.jp/works/4852201425154884427)
   * [紅霞後宮物語　第零幕／雪村花菜](https://kakuyomu.jp/works/4852201425155018614)
   * [紅霞後宮物語　中幕／雪村花菜](https://kakuyomu.jp/works/1177354054883897992)
   * [なら僕は君の事など好きにならないと、何度でも誓おう](https://ncode.syosetu.com/n6167ef/)
@@ -36,7 +35,9 @@
   * [剣と魔法とサイエンス](https://kakuyomu.jp/works/1177354054887316939)
   * [異世界から聖女が来るようなので、邪魔者は消えようと思います](https://kakuyomu.jp/works/1177354054886293774)
   * [世間知らずの錬金術師　―全てを極めたので、次は未来を観光することにした―](https://ncode.syosetu.com/n7546fa/)
+  * [三界の魔術師](https://kakuyomu.jp/works/1177354054883695616)
 * completed
+  * [契赫のフォルクール －英国幻想蒸気譚－](https://kakuyomu.jp/works/4852201425154884427)
   * [魔法大学院第三呪術研究室には研究費がない](https://kakuyomu.jp/works/4852201425154885756)
   * [シャバの「普通」は難しい](https://ncode.syosetu.com/n0641eh/)
   * [きみは小さな居候](https://ncode.syosetu.com/n6016bv/)
