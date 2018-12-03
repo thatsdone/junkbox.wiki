@@ -4,10 +4,10 @@
   * [誰にでもできる影から助ける魔王討伐](https://kakuyomu.jp/works/1177354054880238351)
   * [異邦人、ダンジョンに潜る。](https://kakuyomu.jp/works/1177354054883170654)
   * [魔女と狼に育てられた子供](https://kakuyomu.jp/works/1177354054884297356)
+  * [始まりの魔法使い](https://kakuyomu.jp/works/4852201425154953954)
   * [異世界から帰ったら帰還者同士の世界戦争が始まりました](https://ncode.syosetu.com/n1241ex/)
   * [エルフ公爵は呪われ令嬢をイヤイヤ娶る](https://ncode.syosetu.com/n0730ex/)
   * [剣神と魔帝の息子はダテじゃない](https://kakuyomu.jp/works/1177354054884243039)
-  * [三界の魔術師](https://kakuyomu.jp/works/1177354054883695616)
   * [隠れ勇者と押しかけエルフ](https://kakuyomu.jp/works/1177354054882076467)
   * [リアリスト魔王による聖域なき異世界改革](https://ncode.syosetu.com/n2360eu/)
 * [七野りく](https://kakuyomu.jp/users/yukinagi)
@@ -25,7 +25,7 @@
   * [遺伝子分布論 102K](https://kakuyomu.jp/works/1177354054887118069)
   * [幽（かけそ）しな存在に眠る夢](https://kakuyomu.jp/works/1177354054887021208)
 * misc.
-  * [始まりの魔法使い](https://kakuyomu.jp/works/4852201425154953954)
+
   * [科学の終点は、魔法の世界](https://ncode.syosetu.com/n1791eu/)
 * suspended
   * [紅霞後宮物語　第零幕／雪村花菜](https://kakuyomu.jp/works/4852201425155018614)
@@ -37,6 +37,7 @@
   * [異世界から聖女が来るようなので、邪魔者は消えようと思います](https://kakuyomu.jp/works/1177354054886293774)
   * [世間知らずの錬金術師　―全てを極めたので、次は未来を観光することにした―](https://ncode.syosetu.com/n7546fa/)
 * completed
+  * [三界の魔術師](https://kakuyomu.jp/works/1177354054883695616)
   * [契赫のフォルクール －英国幻想蒸気譚－](https://kakuyomu.jp/works/4852201425154884427)
   * [魔法大学院第三呪術研究室には研究費がない](https://kakuyomu.jp/works/4852201425154885756)
   * [シャバの「普通」は難しい](https://ncode.syosetu.com/n0641eh/)
