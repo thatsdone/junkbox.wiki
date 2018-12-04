@@ -25,9 +25,6 @@
   * [遺伝子分布論 22K](https://kakuyomu.jp/works/1177354054886879824)
   * [遺伝子分布論 102K](https://kakuyomu.jp/works/1177354054887118069)
   * [幽（かけそ）しな存在に眠る夢](https://kakuyomu.jp/works/1177354054887021208)
-* misc.
-
-  * [科学の終点は、魔法の世界](https://ncode.syosetu.com/n1791eu/)
 * suspended
   * [紅霞後宮物語　第零幕／雪村花菜](https://kakuyomu.jp/works/4852201425155018614)
   * [紅霞後宮物語　中幕／雪村花菜](https://kakuyomu.jp/works/1177354054883897992)
@@ -43,5 +40,7 @@
   * [魔法大学院第三呪術研究室には研究費がない](https://kakuyomu.jp/works/4852201425154885756)
   * [シャバの「普通」は難しい](https://ncode.syosetu.com/n0641eh/)
   * [きみは小さな居候](https://ncode.syosetu.com/n6016bv/)
+  * [科学の終点は、魔法の世界](https://ncode.syosetu.com/n1791eu/)
+* misc.
   * [幼女戦記web版](http://www.mai-net.net/bbs/sst/sst.php?act=dump&cate=tiraura&all=24734)
   * [ソ連の宇宙技術は最強過ぎたのだが、それを西側諸国が完全に理解したのはつい最近だった](https://ncode.syosetu.com/n4343eh/)
