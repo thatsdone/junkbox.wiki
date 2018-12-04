@@ -22,6 +22,7 @@
   * [Hi-G. A long long long Distance](https://kakuyomu.jp/works/1177354054880231475)
   * [複雑系彼女のゲーム](https://ncode.syosetu.com/n6914eh/)
   * [10044年の時間跳躍（タイムリープ）](https://kakuyomu.jp/works/1177354054887212969)
+  * [遺伝子分布論 22K](https://kakuyomu.jp/works/1177354054886879824)
   * [遺伝子分布論 102K](https://kakuyomu.jp/works/1177354054887118069)
   * [幽（かけそ）しな存在に眠る夢](https://kakuyomu.jp/works/1177354054887021208)
 * misc.
