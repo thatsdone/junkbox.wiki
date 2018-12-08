@@ -2,6 +2,7 @@
 * fantasy
   * [異世界城主、奮闘中！　～ガチャ姫率いて、目指すは最強の軍勢～（旧題ガチャ姫）](https://kakuyomu.jp/works/1177354054880833903)
   * [輸送戦艦SPACE-DEBRIS](https://kakuyomu.jp/works/1177354054883323347)
+  * [空言ミストノーツ](https://kakuyomu.jp/works/1177354054887659844)
   * [ドラヴァニア戦記](https://kakuyomu.jp/works/1177354054884462712)
   * [誰にでもできる影から助ける魔王討伐](https://kakuyomu.jp/works/1177354054880238351)
   * [異邦人、ダンジョンに潜る。](https://kakuyomu.jp/works/1177354054883170654)
