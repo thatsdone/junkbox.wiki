@@ -23,6 +23,8 @@
   * [放浪者達の狂騒曲](https://kakuyomu.jp/works/1177354054886331107)
   * [レッドサン ブラックムーン](https://kakuyomu.jp/works/1177354054887217272)
   * [鉄錆びの女王機兵](https://kakuyomu.jp/works/1177354054885808737)
+  * [ターミナル エヴォルーション](https://kakuyomu.jp/works/1177354054887176261)
+  * [機械仕掛けと護衛の王]()
   * [Hi-G. A long long long Distance](https://kakuyomu.jp/works/1177354054880231475)
   * [複雑系彼女のゲーム](https://ncode.syosetu.com/n6914eh/)
   * [10044年の時間跳躍（タイムリープ）](https://kakuyomu.jp/works/1177354054887212969)
