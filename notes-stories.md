@@ -2,7 +2,6 @@
 * fantasy
   * [異世界でスローライフを楽しもうとしたら、現代で...](https://kakuyomu.jp/works/1177354054887710622)
   * [異世界城主、奮闘中！　～ガチャ姫率いて、目指すは最強の軍勢～（旧題ガチャ姫）](https://kakuyomu.jp/works/1177354054880833903)
-  * [輸送戦艦SPACE-DEBRIS](https://kakuyomu.jp/works/1177354054883323347)
   * [空言ミストノーツ](https://kakuyomu.jp/works/1177354054887659844)
   * [ドラヴァニア戦記](https://kakuyomu.jp/works/1177354054884462712)
   * [誰にでもできる影から助ける魔王討伐](https://kakuyomu.jp/works/1177354054880238351)
@@ -24,14 +23,13 @@
   * [レッドサン ブラックムーン](https://kakuyomu.jp/works/1177354054887217272)
   * [鉄錆びの女王機兵](https://kakuyomu.jp/works/1177354054885808737)
   * [ターミナル エヴォルーション](https://kakuyomu.jp/works/1177354054887176261)
-  * [機械仕掛けと護衛の王]()
+  * [機械仕掛けと護衛の王](https://kakuyomu.jp/works/1177354054887679192)
   * [Hi-G. A long long long Distance](https://kakuyomu.jp/works/1177354054880231475)
   * [複雑系彼女のゲーム](https://ncode.syosetu.com/n6914eh/)
   * [10044年の時間跳躍（タイムリープ）](https://kakuyomu.jp/works/1177354054887212969)
-  * [遺伝子分布論 22K](https://kakuyomu.jp/works/1177354054886879824)
-  * [遺伝子分布論 102K](https://kakuyomu.jp/works/1177354054887118069)
   * [幽（かけそ）しな存在に眠る夢](https://kakuyomu.jp/works/1177354054887021208)
 * suspended
+  * [輸送戦艦SPACE-DEBRIS](https://kakuyomu.jp/works/1177354054883323347)
   * [紅霞後宮物語　第零幕／雪村花菜](https://kakuyomu.jp/works/4852201425155018614)
   * [紅霞後宮物語　中幕／雪村花菜](https://kakuyomu.jp/works/1177354054883897992)
   * [なら僕は君の事など好きにならないと、何度でも誓おう](https://ncode.syosetu.com/n6167ef/)
@@ -40,6 +38,9 @@
   * [剣と魔法とサイエンス](https://kakuyomu.jp/works/1177354054887316939)
   * [異世界から聖女が来るようなので、邪魔者は消えようと思います](https://kakuyomu.jp/works/1177354054886293774)
   * [世間知らずの錬金術師　―全てを極めたので、次は未来を観光することにした―](https://ncode.syosetu.com/n7546fa/)
+* pending
+  * [遺伝子分布論 22K](https://kakuyomu.jp/works/1177354054886879824)
+  * [遺伝子分布論 102K](https://kakuyomu.jp/works/1177354054887118069)
 * completed
   * [三界の魔術師](https://kakuyomu.jp/works/1177354054883695616)
   * [契赫のフォルクール －英国幻想蒸気譚－](https://kakuyomu.jp/works/4852201425154884427)
