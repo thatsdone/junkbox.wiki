@@ -1,5 +1,6 @@
 # stories
 * fantasy
+  * [異世界でスローライフを楽しもうとしたら、現代で異能バトルに巻き込まれた件　～魔法少女がアップを始めたようです～](https://kakuyomu.jp/works/1177354054887710622)
   * [異世界城主、奮闘中！　～ガチャ姫率いて、目指すは最強の軍勢～（旧題ガチャ姫）](https://kakuyomu.jp/works/1177354054880833903)
   * [輸送戦艦SPACE-DEBRIS](https://kakuyomu.jp/works/1177354054883323347)
   * [空言ミストノーツ](https://kakuyomu.jp/works/1177354054887659844)
