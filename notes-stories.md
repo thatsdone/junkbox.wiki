@@ -23,6 +23,8 @@
   * [レッドサン ブラックムーン](https://kakuyomu.jp/works/1177354054887217272)
   * [鉄錆びの女王機兵](https://kakuyomu.jp/works/1177354054885808737)
   * [ターミナル エヴォルーション](https://kakuyomu.jp/works/1177354054887176261)
+  * [ゲノムの聖痕](https://kakuyomu.jp/works/1177354054887641068)
+  * [この争いの絶えない不老の世界で　～魔王になって平和の為に戦います](https://kakuyomu.jp/works/1177354054886942969)
   * [機械仕掛けと護衛の王](https://kakuyomu.jp/works/1177354054887679192)
   * [Hi-G. A long long long Distance](https://kakuyomu.jp/works/1177354054880231475)
   * [複雑系彼女のゲーム](https://ncode.syosetu.com/n6914eh/)
