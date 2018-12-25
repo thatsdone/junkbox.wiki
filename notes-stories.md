@@ -1,5 +1,6 @@
 # stories
 * fantasy
+  * [リビルドワールド](https://kakuyomu.jp/works/1177354054882530555)
   * [異世界でスローライフを楽しもうとしたら、現代で...](https://kakuyomu.jp/works/1177354054887710622)
   * [異世界城主、奮闘中！　～ガチャ姫率いて、目指すは最強の軍勢～（旧題ガチャ姫）](https://kakuyomu.jp/works/1177354054880833903)
   * [空言ミストノーツ](https://kakuyomu.jp/works/1177354054887659844)
