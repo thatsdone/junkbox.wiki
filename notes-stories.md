@@ -1,6 +1,5 @@
 # stories
 * fantasy
-  * [リビルドワールド](https://kakuyomu.jp/works/1177354054882530555)
   * [異世界でスローライフを楽しもうとしたら、現代で...](https://kakuyomu.jp/works/1177354054887710622)
   * [異世界城主、奮闘中！　～ガチャ姫率いて、目指すは最強の軍勢～（旧題ガチャ姫）](https://kakuyomu.jp/works/1177354054880833903)
   * [空言ミストノーツ](https://kakuyomu.jp/works/1177354054887659844)
@@ -20,6 +19,8 @@
   * [とある小悪党の恋](https://kakuyomu.jp/works/1177354054886099336)
   * [剣星様は甘やかしたい！](https://kakuyomu.jp/works/1177354054885753864)
 * SF
+  * [有機の罪と無機の罰](https://kakuyomu.jp/works/1177354054885870331)
+  * [リビルドワールド](https://kakuyomu.jp/works/1177354054882530555)
   * [放浪者達の狂騒曲](https://kakuyomu.jp/works/1177354054886331107)
   * [レッドサン ブラックムーン](https://kakuyomu.jp/works/1177354054887217272)
   * [鉄錆びの女王機兵](https://kakuyomu.jp/works/1177354054885808737)
