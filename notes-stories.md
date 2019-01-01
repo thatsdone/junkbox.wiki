@@ -19,12 +19,10 @@
   * [とある小悪党の恋](https://kakuyomu.jp/works/1177354054886099336)
   * [剣星様は甘やかしたい！](https://kakuyomu.jp/works/1177354054885753864)
 * SF
-  * [有機の罪と無機の罰](https://kakuyomu.jp/works/1177354054885870331)
   * [リビルドワールド](https://kakuyomu.jp/works/1177354054882530555)
   * [放浪者達の狂騒曲](https://kakuyomu.jp/works/1177354054886331107)
   * [レッドサン ブラックムーン](https://kakuyomu.jp/works/1177354054887217272)
   * [鉄錆びの女王機兵](https://kakuyomu.jp/works/1177354054885808737)
-  * [ターミナル エヴォルーション](https://kakuyomu.jp/works/1177354054887176261)
   * [ゲノムの聖痕](https://kakuyomu.jp/works/1177354054887641068)
   * [この争いの絶えない不老の世界で　～魔王になって平和の為に戦います](https://kakuyomu.jp/works/1177354054886942969)
   * [機械仕掛けと護衛の王](https://kakuyomu.jp/works/1177354054887679192)
@@ -52,6 +50,8 @@
   * [シャバの「普通」は難しい](https://ncode.syosetu.com/n0641eh/)
   * [きみは小さな居候](https://ncode.syosetu.com/n6016bv/)
   * [科学の終点は、魔法の世界](https://ncode.syosetu.com/n1791eu/)
+  * [有機の罪と無機の罰](https://kakuyomu.jp/works/1177354054885870331)
+  * [ターミナル エヴォルーション](https://kakuyomu.jp/works/1177354054887176261)
 * misc.
   * [幼女戦記web版](http://www.mai-net.net/bbs/sst/sst.php?act=dump&cate=tiraura&all=24734)
   * [ソ連の宇宙技術は最強過ぎたのだが、それを西側諸国が完全に理解したのはつい最近だった](https://ncode.syosetu.com/n4343eh/)
