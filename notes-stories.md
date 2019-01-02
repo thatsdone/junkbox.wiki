@@ -13,6 +13,7 @@
   * [剣神と魔帝の息子はダテじゃない](https://kakuyomu.jp/works/1177354054884243039)
   * [隠れ勇者と押しかけエルフ](https://kakuyomu.jp/works/1177354054882076467)
   * [リアリスト魔王による聖域なき異世界改革](https://ncode.syosetu.com/n2360eu/)
+  * [ヨアン王子の幸福な逃亡](https://kakuyomu.jp/works/1177354054887625973)
 * [七野りく](https://kakuyomu.jp/users/yukinagi)
   * [公女殿下の家庭教師](https://kakuyomu.jp/works/1177354054884195461)
   * [辺境都市の育成者](https://kakuyomu.jp/works/1177354054884214319)
