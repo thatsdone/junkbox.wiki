@@ -31,7 +31,6 @@
   * [機械仕掛けと護衛の王](https://kakuyomu.jp/works/1177354054887679192)
   * [Hi-G. A long long long Distance](https://kakuyomu.jp/works/1177354054880231475)
   * [複雑系彼女のゲーム](https://ncode.syosetu.com/n6914eh/)
-  * [10044年の時間跳躍（タイムリープ）](https://kakuyomu.jp/works/1177354054887212969)
   * [幽（かけそ）しな存在に眠る夢](https://kakuyomu.jp/works/1177354054887021208)
 * suspended
   * [輸送戦艦SPACE-DEBRIS](https://kakuyomu.jp/works/1177354054883323347)
@@ -47,6 +46,7 @@
   * [遺伝子分布論 22K](https://kakuyomu.jp/works/1177354054886879824)
   * [遺伝子分布論 102K](https://kakuyomu.jp/works/1177354054887118069)
 * completed
+  * [10044年の時間跳躍（タイムリープ）](https://kakuyomu.jp/works/1177354054887212969)
   * [三界の魔術師](https://kakuyomu.jp/works/1177354054883695616)
   * [契赫のフォルクール －英国幻想蒸気譚－](https://kakuyomu.jp/works/4852201425154884427)
   * [魔法大学院第三呪術研究室には研究費がない](https://kakuyomu.jp/works/4852201425154885756)
