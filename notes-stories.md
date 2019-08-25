@@ -1,12 +1,7 @@
 # stories
 * fantasy
-  * [悲愴のディス・パーダ　ー因果応報の旋律ー](https://kakuyomu.jp/works/1177354054885028679)
-  * [次元の裂け目に落ちた転移の先で](https://kakuyomu.jp/works/1177354054881126544)
-  * [異世界でスローライフを楽しもうとしたら、現代で...](https://kakuyomu.jp/works/1177354054887710622)
-  * [異世界城主、奮闘中！　～ガチャ姫率いて、目指すは最強の軍勢～（旧題ガチャ姫）](https://kakuyomu.jp/works/1177354054880833903)
   * [異世界から帰ったら帰還者同士の世界戦争が始まりました](https://ncode.syosetu.com/n1241ex/)
   * [エルフ公爵は呪われ令嬢をイヤイヤ娶る](https://ncode.syosetu.com/n0730ex/)
-  * [リアリスト魔王による聖域なき異世界改革](https://ncode.syosetu.com/n2360eu/)
 * SF
   * [複雑系彼女のゲーム](https://ncode.syosetu.com/n6914eh/)
 * suspended
