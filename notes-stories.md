@@ -2,6 +2,7 @@
 * fantasy
   * [異世界から帰ったら帰還者同士の世界戦争が始まりました](https://ncode.syosetu.com/n1241ex/)
   * [エルフ公爵は呪われ令嬢をイヤイヤ娶る](https://ncode.syosetu.com/n0730ex/)
+  * [Knights&Magic](https://ncode.syosetu.com/n3556o/)
 * SF
   * [複雑系彼女のゲーム](https://ncode.syosetu.com/n6914eh/)
 * suspended
