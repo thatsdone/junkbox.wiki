@@ -20,4 +20,5 @@
   * [幼女戦記web版](http://www.mai-net.net/bbs/sst/sst.php?act=dump&cate=tiraura&all=24734)
   * [ソ連の宇宙技術は最強過ぎたのだが、それを西側諸国が完全に理解したのはつい最近だった](https://ncode.syosetu.com/n4343eh/)
   * [航空エンジニアのやり直し　～航空技術者は二度目に引き起こされた大戦から祖国を守り抜く～](https://ncode.syosetu.com/n3926fe/)
+  * [原初の神を仲間にした辺獄唯一の地球人はあの世で初めて本気を出した](https://ncode.syosetu.com/n7499fa/)
 
