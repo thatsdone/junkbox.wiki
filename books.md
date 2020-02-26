@@ -37,4 +37,4 @@
 * DONE: Computer Architecture, Sixth Edition: A Quantitative Approach
   * https://www.amazon.co.jp/dp/0128119055/
   * \1,2958
-  * この間のRISC-V打ち合わせでも話題になっていた、いわゆるヘネパタ本の最新版。ISAがRISC-Vに書き換わってる。'18/05/28納品
+  * いわゆるヘネパタ本の最新版。ISAがRISC-Vに書き換わってる。
