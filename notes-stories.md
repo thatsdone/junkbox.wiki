@@ -1,10 +1,10 @@
 # stories
 * misc.
-  * [ソ連の宇宙技術は最強過ぎたのだが、それを西側諸国が完全に理解したのはつい最近だった](https://ncode.syosetu.com/n4343eh/)
-  * [航空エンジニアのやり直し　～航空技術者は二度目に引き起こされた大戦から祖国を守り抜く～](https://ncode.syosetu.com/n3926fe/)
-  * [原初の神を仲間にした辺獄唯一の地球人はあの世で初めて本気を出した](https://ncode.syosetu.com/n7499fa/)
-* fantasy
+  * [秘密だらけの僕のお嫁さんは、大陸屈指の実力を誇るドラゴンスレイヤーです](https://ncode.syosetu.com/n5442en/?p=4)
   * [異世界から帰ったら帰還者同士の世界戦争が始まりました](https://ncode.syosetu.com/n1241ex/)
+  * [航空エンジニアのやり直し　～航空技術者は二度目に引き起こされた大戦から祖国を守り抜く～](https://ncode.syosetu.com/n3926fe/)
+  * [ソ連の宇宙技術は最強過ぎたのだが、それを西側諸国が完全に理解したのはつい最近だった](https://ncode.syosetu.com/n4343eh/)
+  * [原初の神を仲間にした辺獄唯一の地球人はあの世で初めて本気を出した](https://ncode.syosetu.com/n7499fa/)
 * SF
   * [複雑系彼女のゲーム](https://ncode.syosetu.com/n6914eh/)
 * suspended
