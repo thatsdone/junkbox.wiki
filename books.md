@@ -1,4 +1,7 @@
 # 欲しい本とかおすすめの本とか
+* Performance Modeling and Design of Computer Systems: Queueing Theory in Action
+    * https://www.amazon.co.jp/dp/1107027500
+    * \9386
 * Time Series Analysis: Forecasting and Control 
     * https://www.amazon.co.jp/Time-Analysis-Forecasting-Probability-Statistics/dp/1118675029/
     * \14232
