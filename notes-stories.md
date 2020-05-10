@@ -1,5 +1,6 @@
 # stories
 * misc.
+  * [魔女の花嫁TFBE（仮題）](https://syosetu.org/novel/215817/)
   * [亡びの国の征服者～魔王は世界を征服するようです～](https://ncode.syosetu.com/n5677cl/?p=2)
   * [魔王学院の不適合者　～史上最強の魔王の始祖、転生して子孫たちの学校へ通う～](https://ncode.syosetu.com/n1578dx/)
   * [秘密だらけの僕のお嫁さんは、大陸屈指の実力を誇るドラゴンスレイヤーです](https://ncode.syosetu.com/n5442en/?p=4)
