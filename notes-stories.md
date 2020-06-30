@@ -1,6 +1,7 @@
 # stories
 * misc.
-　* [平賀譲は譲らない](https://ncode.syosetu.com/n3309di)
+  * [異世界転移で女神様から祝福を！　～いえ、手持ちの異能があるので結構です～](https://ncode.syosetu.com/n2031cu/)
+  * [平賀譲は譲らない](https://ncode.syosetu.com/n3309di)
   * [魔女の花嫁TFBE（仮題）](https://syosetu.org/novel/215817/)
   * [亡びの国の征服者～魔王は世界を征服するようです～](https://ncode.syosetu.com/n5677cl/?p=2)
   * [魔王学院の不適合者　～史上最強の魔王の始祖、転生して子孫たちの学校へ通う～](https://ncode.syosetu.com/n1578dx/)
